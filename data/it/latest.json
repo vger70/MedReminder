@@ -1,13 +1,13 @@
 {
   "country": "IT",
-  "version": "202611",
-  "file": "aifa-202611.zip",
-  "generated": "2026-11-02T09:19:08.757835+00:00",
+  "version": "202612",
+  "file": "aifa-202612.zip",
+  "generated": "2026-12-01T20:55:16.439864+00:00",
   "file_count": 2,
-  "sha256": "150d5f2a6e6e747bd5cc599a3d6952cbc183334859a9ed764f3e811a49b5fe70",
-  "size": 4963630,
+  "sha256": "f0c5a38347594469f06bfcd87cc31358ee06573ab252b8703576be5c65370f7e",
+  "size": 4963120,
   "rows": {
-    "confezioni_fornitura.csv": 160314,
-    "PA_confezioni.csv": 339390
+    "confezioni_fornitura.csv": 160119,
+    "PA_confezioni.csv": 340245
   }
 }
