@@ -1,13 +1,13 @@
 {
   "country": "EU",
-  "version": "202611",
-  "file": "ema-epar-202611.zip",
-  "generated": "2026-11-01T11:12:42.930317+00:00",
+  "version": "202612",
+  "file": "ema-epar-202612.zip",
+  "generated": "2026-12-03T03:40:49.762156+00:00",
   "file_count": 1,
-  "sha256": "8b9ff308279661a73ebd84dcfaaff6b525e4a33cece1d5b4cb549b44c1cc9e1f",
-  "size": 502934,
+  "sha256": "f89820228220f39b68ca9c02d5511faad1d86b656f5f37f299ce9b42fdad64fb",
+  "size": 505075,
   "rows": {
-    "ema-epar.csv": 2754,
-    "ema-epar.csv (Human)": 2357
+    "ema-epar.csv": 2765,
+    "ema-epar.csv (Human)": 2365
   }
 }
