@@ -1,0 +1,14 @@
+{
+  "country": "FR",
+  "version": "202612",
+  "file": "bdpm-202612.zip",
+  "generated": "2026-12-01T21:58:38.031464+00:00",
+  "file_count": 3,
+  "sha256": "453455c7341480f07d932ac558e794f08a56e14d3c9c5b80234eaa709329e336",
+  "size": 1650575,
+  "rows": {
+    "CIS_bdpm.txt": 15884,
+    "CIS_CIP_bdpm.txt": 20880,
+    "CIS_COMPO_bdpm.txt": 32379
+  }
+}
