@@ -1,14 +1,14 @@
 {
   "country": "IT",
-  "version": "20261207",
-  "file": "shortages-20261207.json",
-  "generated": "2026-12-08T15:45:54.329070+00:00",
-  "sha256": "6922a26cfd46b1b0feaabbee000f84243b7be812e7b686043edb872cc32f077f",
-  "size": 258249,
+  "version": "20261215",
+  "file": "shortages-20261215.json",
+  "generated": "2026-12-16T00:36:05.655925+00:00",
+  "sha256": "2172949e9e0930b3d3d42ebe09e5a88fa824d6ccb383e0201882a2bc3e4e1dc1",
+  "size": 256998,
   "rows": {
-    "entries": 2558
+    "entries": 2545
   },
   "source": {
-    "lastModified": "Mon, 07 Dec 2026 12:25:15 GMT"
+    "lastModified": "Tue, 15 Dec 2026 14:40:47 GMT"
   }
 }
