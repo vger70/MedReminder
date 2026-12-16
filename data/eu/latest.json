@@ -1,0 +1,13 @@
+{
+  "country": "EU",
+  "version": "202612",
+  "file": "ema-epar-202612.zip",
+  "generated": "2026-12-03T03:40:49.762156+00:00",
+  "file_count": 1,
+  "sha256": "f89820228220f39b68ca9c02d5511faad1d86b656f5f37f299ce9b42fdad64fb",
+  "size": 505075,
+  "rows": {
+    "ema-epar.csv": 2765,
+    "ema-epar.csv (Human)": 2365
+  }
+}

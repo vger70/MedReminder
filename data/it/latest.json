@@ -1,0 +1,13 @@
+{
+  "country": "IT",
+  "version": "202612",
+  "file": "aifa-202612.zip",
+  "generated": "2026-12-01T20:55:16.439864+00:00",
+  "file_count": 2,
+  "sha256": "f0c5a38347594469f06bfcd87cc31358ee06573ab252b8703576be5c65370f7e",
+  "size": 4963120,
+  "rows": {
+    "confezioni_fornitura.csv": 160119,
+    "PA_confezioni.csv": 340245
+  }
+}
