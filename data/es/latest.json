@@ -1,10 +1,10 @@
 {
   "country": "ES",
-  "version": "202612",
-  "file": "aemps-202612.zip",
-  "generated": "2026-12-01T21:44:27.762661+00:00",
+  "version": "202701",
+  "file": "aemps-202701.zip",
+  "generated": "2027-01-01T11:36:48.111080+00:00",
   "file_count": 1,
-  "sha256": "dea24941c1f8138ac11622aeb37739625d919dfe126feb9894199346e1677d5b",
+  "sha256": "d9cfd0ca178422d5344233df180fd66ceb003b45c07f1f2bf2e1dd0c7ddf5034",
   "size": 2625880,
   "rows": {
     "aemps.xlsx": 26763
