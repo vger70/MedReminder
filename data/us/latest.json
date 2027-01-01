@@ -1,0 +1,12 @@
+{
+  "country": "US",
+  "version": "202701",
+  "file": "fda-ndc-202701.zip",
+  "generated": "2027-01-01T12:59:50.686892+00:00",
+  "file_count": 1,
+  "sha256": "c39682a04617a7a7710dccfc0ed2a7a9abf48068e804feb393ea8500be22fd8f",
+  "size": 8004705,
+  "rows": {
+    "fda-ndc.tsv": 213935
+  }
+}

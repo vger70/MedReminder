@@ -1,0 +1,14 @@
+{
+  "country": "IT",
+  "version": "20261223",
+  "file": "shortages-20261223.json",
+  "generated": "2026-12-29T12:54:12.754166+00:00",
+  "sha256": "301fff02119aede37d4b580c3e5ab7c763f1338244e3d154a318bdb65ed1d1ab",
+  "size": 259379,
+  "rows": {
+    "entries": 2567
+  },
+  "source": {
+    "lastModified": "Wed, 23 Dec 2026 14:02:16 GMT"
+  }
+}

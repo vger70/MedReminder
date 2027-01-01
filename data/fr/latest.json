@@ -1,0 +1,14 @@
+{
+  "country": "FR",
+  "version": "202701",
+  "file": "bdpm-202701.zip",
+  "generated": "2027-01-01T11:52:39.043938+00:00",
+  "file_count": 3,
+  "sha256": "41f24fa776c9fc18b263414f03133f83c00d96ed844d8837b3d8840a8481d451",
+  "size": 1651219,
+  "rows": {
+    "CIS_bdpm.txt": 15884,
+    "CIS_CIP_bdpm.txt": 20901,
+    "CIS_COMPO_bdpm.txt": 32379
+  }
+}

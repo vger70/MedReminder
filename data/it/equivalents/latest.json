@@ -1,0 +1,15 @@
+{
+  "country": "IT",
+  "version": "20261215",
+  "file": "equivalents-20261215.json",
+  "generated": "2026-12-16T00:44:33.003021+00:00",
+  "sha256": "176a1468aea460a17036a8467f139878a142a70ed0dee89ad98c276b5ea3ece4",
+  "size": 1913027,
+  "rows": {
+    "groups": 1027,
+    "packages": 8678
+  },
+  "source": {
+    "lastModified": "Tue, 15 Dec 2026 13:31:47 GMT"
+  }
+}
